@@ -13,6 +13,7 @@ I'm not a traditional coder. I use Grok as my team: it handles the starting poin
 - **Scheduled automations** that publish, check, remind and review work without me starting them
 - **Live websites** built with Grok Build and WordPress
 - **A news & business blog** researched, fact-checked and published with Grok Bot
+- **Indie Author News**, a biweekly newsletter on X prepared with Grok Projects, reaching thousands of views from an account with a few hundred followers
 - **35+ self-published books** on Amazon, written 100% by me and marketed with help from my bots
 
 ---
@@ -27,11 +28,20 @@ I'm not a traditional coder. I use Grok as my team: it handles the starting poin
 | Personal bio | Grok Build | [kokab.grok.me](https://kokab.grok.me) |
 | Tutorial video | Grok Build | [grokprotips.grok.me](https://grokprotips.grok.me) |
 | Product design shop | Grok Bot (listings & marketing) | [@KokabsDesigns](https://x.com/KokabsDesigns) |
+| Indie Author News (biweekly newsletter) | Grok Projects | [Latest issue](https://x.com/krbooktalk/status/2127766493265899781) |
 | Book talk & reviews | Grok Bot | [@KRBOOKTALK](https://x.com/KRBOOKTALK) |
 | Grok tutorials & tips | Grok + Grok Bot | [@GrokProTips](https://x.com/GrokProTips) |
 | Arabic lessons | Grok automations | [@ArabicMadeEZ](https://x.com/ArabicMadeEZ) |
 
 **Example tutorial made with Grok:** https://x.com/grokprotips/status/2102918098693017774
+
+---
+
+## Indie Author News
+
+A biweekly newsletter for indie authors, published on X at [@KRBOOKTALK](https://x.com/KRBOOKTALK) and prepared with the help of Grok Projects. Each issue reaches thousands of views, even though the account has only a few hundred followers.
+
+**Latest issue:** https://x.com/krbooktalk/status/2127766493265899781
 
 ---
 
@@ -94,7 +104,7 @@ Author of 35+ self-published books on Amazon. [See all my books](https://www.ama
 
 ## Tools
 
-Grok Build · Grok Bot · Grok automations · Grok (research, writing, images) · WordPress · Elementor · Substack · Etsy · Printify · X
+Grok Build · Grok Bot · Grok Projects · Grok automations · Grok (research, writing, images) · WordPress · Elementor · Substack · Etsy · Printify · X
 
 ---
 
