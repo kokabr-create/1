@@ -39,7 +39,7 @@ I'm not a traditional coder. I use Grok as my team: it handles the starting poin
 
 ## Indie Author News
 
-A biweekly newsletter for indie authors, published on X at [@KRBOOKTALK](https://x.com/KRBOOKTALK) and prepared with the help of Grok Projects. Each issue reaches thousands of views, even though the account has only a few hundred followers.
+A biweekly newsletter for indie authors, published on X at [@KRBOOKTALK](https://x.com/KRBOOKTALK) and prepared with the help of Grok Projects. Issues reach thousands of views, even though the account has only a few hundred followers.
 
 **Latest issue:** https://x.com/krbooktalk/status/2127766493265899781
 
