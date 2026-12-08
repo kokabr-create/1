@@ -92,6 +92,8 @@ Each bot has one job, its own memory and its own routines. They can message each
 - **Entrepreneur:** contributor ([my articles](https://www.entrepreneur.com/author/kokab-rahman))
 - **Nonfiction Authors Association:** [Expert Round-Up: How Do You Locate Speaking Opportunities](https://nonfictionauthorsassociation.com/expert-round-up-how-do-you-locate-speaking-opportunities/)
 
+**More media features:** [radeya.biz/media](https://www.radeya.biz/media)
+
 ---
 
 ## Books
@@ -110,6 +112,6 @@ Grok Build · Grok Bot · Grok Projects · Grok automations · Grok (research, w
 
 ---
 
-**Find me on X:** [@kayrmn](https://x.com/kayrmn) · [@GrokProTips](https://x.com/GrokProTips) · [@RadeyaBizSrvc](https://x.com/RadeyaBizSrvc) · [@KRBOOKTALK](https://x.com/KRBOOKTALK) · [@ArabicMadeEZ](https://x.com/ArabicMadeEZ)
+**Find me on X:** [@kayrmn](https://x.com/kayrmn) · [@GrokProTips](https://x.com/GrokProTips) · [@RadeyaBizSrvc](https://x.com/RadeyaBizSrvc) · [@RadeyaCareers](https://x.com/RadeyaCareers) · [@KRBOOKTALK](https://x.com/KRBOOKTALK) · [@KokabPublishing](https://x.com/KokabPublishing) · [@AccountancyBook](https://x.com/AccountancyBook) · [@ArabicMadeEZ](https://x.com/ArabicMadeEZ)
 
 *This repo is a living overview of my Grok-powered work and is updated as the projects grow.*
