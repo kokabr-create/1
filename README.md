@@ -10,6 +10,7 @@ I'm not a traditional coder. I use Grok as my team: it handles the starting poin
 ## Highlights
 
 - **23 Grok Bots** running as a coordinated team across content, publishing, sales, research, strategy and wellbeing
+- **Head Bot, my first public Grok Bot template:** a one-on-one executive assistant for solo founders that anyone can [add to Grok Bot](https://x.ai/bot/-t1q-YQ1hTj1-6Oiiw02d)
 - **Scheduled automations** that publish, check, remind and review work without me starting them
 - **Live websites** built with Grok Build and WordPress
 - **A news & business blog** researched, fact-checked and published with Grok Bot
@@ -22,6 +23,7 @@ I'm not a traditional coder. I use Grok as my team: it handles the starting poin
 
 | Project | Built with | Link |
 |---|---|---|
+| Head Bot (public Grok Bot template) | Grok Bot | [Add Head Bot](https://x.ai/bot/-t1q-YQ1hTj1-6Oiiw02d) |
 | Islamic website | Grok Build + WordPress | [liveislam.co.uk](https://liveislam.co.uk) |
 | Radeya Global business site | WordPress, maintained with Grok Bot | [radeya.biz](https://www.radeya.biz) |
 | News & business blog | Grok Bot + automations | [radeya.biz/blog](https://www.radeya.biz/blog) |
@@ -51,7 +53,7 @@ Each bot has one job, its own memory and its own routines. They can message each
 
 | Area | Bots | What they do |
 |---|---|---|
-| Operations | Head Bot | Coordinates the team, maintains the website, runs reviews of the other bots |
+| Operations | Head Bot ([public template](https://x.ai/bot/-t1q-YQ1hTj1-6Oiiw02d)) | My go-to executive assistant: answers business questions, creates and improves materials like this README, coordinates the team, maintains the website, runs reviews of the other bots |
 | Publishing | Radeya Global Blog | Researches, fact-checks and publishes news articles, with disclosed update notes |
 | Social media | X Accounts, Instagram, Growth Strategy | Posts and replies for @kayrmn and @RadeyaBizSrvc, weekly Instagram picks |
 | Newsletter | Substack Assistant | Drafts and plans free and paid Substack posts |
